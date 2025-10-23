@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<garage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="garage.xsd">
+    <voitures>
+        <voiture id="1">
+            <marque>Toyota</marque>
+            <modele>Corolla</modele>
+            <annee>2020</annee>
+            <plaque>ABC123</plaque>
+            <reparations>
+                <reparation date="2023-10-01">
+                    <description>Changement de batterie controleur du moteur electrique et diagnostic ECU</description>
+                    <pieces>
+                        <piece nom="Batterie" numero="BAT001" cout="150.00"/>
+                        <piece nom="Capteur de température" numero="SEN002" cout="75.50"/>
+                        <piece nom="Controleur" numero="SEN022" cout="3000"/>
+
+                    </pieces>
+                    <mecanicien nom="Jean Dupont" specialite="Electronique"/>
+                </reparation>
+                <reparation date="2023-11-15">
+                    <description>Réparation du système de freinage ABS</description>
+                    <pieces>
+                        <piece nom="Disque de frein" numero="BRK003" cout="200.00"/>
+                        <piece nom="Disque embrayage" numero="MK02" cout="300"/>
+                    </pieces>
+                    <mecanicien nom="Marie Curie" specialite="Mecanique"/>
+                </reparation>
+            </reparations>
+        </voiture>
+        <voiture id="2">
+            <marque>Ford</marque>
+            <modele>Focus</modele>
+            <annee>2019</annee>
+            <plaque>XYZ456</plaque>
+            <reparations>
+                <reparation date="2023-09-20">
+                    <description>Mise à jour logiciel du moteur</description>
+                    <pieces/>
+                    <mecanicien nom="Pierre Durand" specialite="Informatique embarquee"/>
+                </reparation>
+            </reparations>
+        </voiture>
+    </voitures>
+</garage>
